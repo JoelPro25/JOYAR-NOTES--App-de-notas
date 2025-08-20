@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(48, 48, 48);
+}
+div.contanier{
+    background-color: #fff;
+    width: 90vw;
+    height: 100vh;
+    padding: 5px;
+    padding-top: 15px;
+    margin-top: 30px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 8px 16px rgba(235, 232, 232, 0.2), 
+    0 4px 6px rgba(245, 239, 239, 0.1);
+
+}
+header{
+    color: green;
+    text-align: center;
+    font-size: 16px;
+    padding-top: 25px;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 166px rgba(48, 48, 48, 0.2), 
+    0 4px 44px rgba(1, 1, 1, 0.1);
+}
+#form-notes{
+    display: none;
+    margin: 0 auto;
+}
+div.notes-input{
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+#titulo-input{
+    font-family: monospace;
+    font-size: 18px;
+    border: 1px solid #f5f5f5;
+    padding: 8px 25px;
+    width: 80vw;
+    margin-bottom: 5px;
+}
+textarea{
+    height: 200px;
+    width: 80vw;
+    padding: 10px;
+    margin: 0 auto;
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-family: monospace;
+}
+button#addNotes{width: 100%;
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+    color: #fff;
+    background-color: green;
+    cursor: pointer;
+    transition: 0.6s;
+}
+div#create{
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 25px;
+    box-shadow: 0 1px 6px rgba(48, 48, 48, 0.2), 
+    0 5px 5px rgba(53, 53, 53, 0.1);
+}
+
+button#createNotes{
+    width: 100%;
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+    color: #fff;
+    background-color: green;
+    cursor: pointer;
+    transition: 0.6s;
+}
+
+button#createNotes:hover{
+    transform: scale(0.9);
+    background-color: #3d7e3d;
+}
+div.edit-notes{
+    display: none;
+    height: 25%;
+    padding: 15px;
+    margin-bottom: 40px;
+    box-shadow: 0 1px 6px rgba(48, 48, 48, 0.2), 
+    0 5px 5px rgba(53, 53, 53, 0.1);
+}
+#edit-input{
+    border: solid 1px #3d7e3d;
+    border-radius: 3px;
+    margin-bottom: 30px;
+    padding: 8px 30px;
+    width: 300px;
+}
+#edit-from button{
+    padding: 8px;
+    width: 20%;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    background-color: green;
+    transition: 0.6s;
+}
+
+div#search-note{
+    width: 85vw;
+    margin-top: 50px;
+    height: 15%;
+    margin-bottom: 50px;
+    padding: 15px;
+    box-shadow: 0 1px 6px rgba(48, 48, 48, 0.2), 
+    0 5px 5px rgba(53, 53, 53, 0.1);
+}
+#search-note{
+    padding: 8px 30px;
+    width: 300px;
+    border-radius: 3px;
+    border: 1px solid #f5f5f5;
+    font-size: 18px;
+}
+div#search-note button{
+    padding: 8px;
+    width: 20%;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    background-color: green;
+    transition: 0.6s;
+}
+div#notes-content{
+    width: 89vw;
+    margin: 0 auto;
+    border: 2px solid #f5f5f5;
+    padding: 15px;
+    padding-top: 20px;
+    border-radius: 5px;
+    box-shadow: 0 8px 16px rgba(11, 11, 11, 0.2), 
+    0 4px 6px rgba(43, 43, 43, 0.1);
+    background-color: #fff;
+}
+h2{
+    color: #3d7e3d;
+    font-size: 20px;
+    margin-left: 25px;
+    margin-bottom: 8px;
+}
+div.note{
+    width: 60vw;
+    margin-bottom: 30px;
+    display: flex;
+    box-shadow: 0 8px 16px rgba(11, 11, 11, 0.2), 
+    0 4px 6px rgba(43, 43, 43, 0.1);
+    background-color: #fff;
+}
+textarea.note-text{
+    width: 29vw;
+    text-align:center;
+    border: 2px solid #f5f5f5;
+}
+button.btnExcluir{
+    margin-top: 50px;
+    margin: 50px auto;
+    height: 5vh;
+    width: 25vw;
+    border: 2px solid #3d7e3d;
+    color: #3d7e3d;
+    font-weight: 800;
+    cursor: pointer;
+}
+span.ib{
+    margin-left: 30px;
+}

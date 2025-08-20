@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="styles/style.css">
+    <title>BlackNote - App de Notas</title>
+</head>
+<body>
+    <div class="contanier">
+        <header>
+            <h2>Minhas Notas</h2>
+        </header>
+        <div id="create">
+            <button id="createNotes">
+                <h3>Criar</h3>
+            </button>
+        </div>
+        <form id="form-notes"> 
+        <div class="title-notes">
+            <input type="text" id="titulo-input" placeholder="Título...">
+        </div>
+        <div class="notes-input">
+            <textarea id="notes-input" placeholder="Digite suas Anotações..."></textarea>
+            <br>
+            <button type="submit" id="addNotes">
+                <span class="material-symbols-outlined">
+                    check
+                    </span>
+            </button>
+        </div>
+        </form>
+        
+        <div class="edit-notes">
+            <form id="edit-from">
+                <h4>Editar Nota:</h4>
+                <div class="edit-from">
+                <input type="text" id="edit-input">
+                <button type="submit">
+                    <span class="material-symbols-outlined">
+                        done_all
+                        </span>
+                </button>
+                </div>
+                <button>Cancelar</button>
+            </form>
+        </div>
+
+        <div id="search-note">
+            <input type="text"  id="search-note" placeholder="Buscar...">
+            <button type="button">
+                <span class="material-symbols-outlined">
+                    backspace
+                    </span>
+            </button>
+        </div>
+
+        <div id="notes-content">
+            <h2>Notas:</h2>
+        
+            
+        </div>
+            <br>
+        <footer>
+            <span class="ib"><b>joelpix25@gmail.com</b></span>
+            <span class="ib">Joel Panzo Vieira</span>
+            <span class="ib">940951844</span>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
